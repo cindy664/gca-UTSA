@@ -1,4 +1,129 @@
-{
-"secondaryBrandColor":"#ffb300",
-"primaryBrandColor":"#000000",
-} 
+[
+  {
+    "item": "home",
+    "schoolname": "University of Texas at San Antonio",
+    "abbreviation": "UTSA",
+    "genericProgramName": "The Global Career Accelerator",
+    "secondaryBrandColor": "#F15A22",
+    "primaryBrandColor": "#032044",
+    "buttonColor": "#F15A22",
+    "buttonTextColor": "#ffffff",
+    "logo": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/bad0d961febe4f229536d370ebbb97ed/logo-school-dynamic-email/utsa_1.png",
+    "cobranded_logo": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/669d5713-9b6a-46bb-bd7e-c542cff6dd6a/bad0d961febe4f229536d370ebbb97ed/logo-school-cobrand-gca-dynamic-email/utsa_1.png",
+    "partner_id": "001Rd000000P7HdIAK",
+    "programName": "UT San Antonio Global Career Accelerator",
+    "termsandConditionsPolicy": "https://www.utsa.edu/policies/#_ga=2.42408678.2130508855.1692576888-1416629613.1692576888",
+    "registrationMessage": "Registration is now open.",
+    "credits": "6 UTSA credits",
+    "startDate": "May 26",
+    "endDate": "August 4"
+  },
+  {
+    "item": "about",
+    "schoolname": "University of Texas at San Antonio",
+    "genericProgramName": "The Global Career Accelerator",
+    "schoolFullAddress": "Graduate School and Research Building, GSR 2.116  Main Campus  1 UTSA Circle  San Antonio, TX 78249",
+    "abbreviation": "UTSA",
+    "phone": "(210) 405-9277",
+    "credits": "6 UTSA credits",
+    "programFee": "+ 1,675",
+    "seasonYear": "Summer 2026",
+    "term": "Summer",
+    "season": "Summer",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "explore-tracks",
+    "credits": "6 UTSA credits",
+    "abbreviation": "UTSA",
+    "registrationMessage": "Registration is now open."
+  },
+  {
+    "item": "digital-marketing",
+    "schoolname": "University of Texas at San Antonio",
+    "trackTitle": "Digital Marketing Track",
+    "credits": "6 UTSA credits",
+    "abbreviation": "UTSA",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "GLA 4936.002: Internship in Global Affairs",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 4",
+    "term2StartDate": "August 25",
+    "term2EndDate": "December 12"
+  },
+  {
+    "item": "coding-for-web",
+    "schoolname": "University of Texas at San Antonio",
+    "trackTitle": "Web Development for Everyone Track",
+    "credits": "6 UTSA credits",
+    "abbreviation": "UTSA",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "GLA 4936.002: Internship in Global Affairs",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 4",
+    "term2StartDate": "August 25",
+    "term2EndDate": "December 12"
+  },
+  {
+    "item": "data-analytics",
+    "schoolname": "University of Texas at San Antonio",
+    "trackTitle": "Data Analytics Track",
+    "credits": "6 UTSA credits",
+    "abbreviation": "UTSA",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "GLA 4936.002: Internship in Global Affairs",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 4",
+    "term2StartDate": "August 25",
+    "term2EndDate": "December 12"
+  },
+  {
+    "item": "coding-for-data",
+    "schoolname": "University of Texas at San Antonio",
+    "trackTitle": "Coding for Data Track",
+    "credits": "6 UTSA credits",
+    "abbreviation": "UTSA",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "GLA 4936.002: Internship in Global Affairs",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 4",
+    "term2StartDate": "August 25",
+    "term2EndDate": "December 12"
+  },
+  {
+    "item": "career-rotation",
+    "schoolname": "University of Texas at San Antonio",
+    "trackTitle": "Career Rotation Track",
+    "credits": "6 UTSA credits",
+    "abbreviation": "UTSA",
+    "registrationMessage": "Registration is now open.",
+    "courseCode1": "GLA 4936.002: Internship in Global Affairs",
+    "seasonYear1": "Summer 2026",
+    "seasonYear2": "Fall 2026",
+    "term1StartDate": "May 26",
+    "term1EndDate": "August 4",
+    "term2StartDate": "August 25",
+    "term2EndDate": "December 12"
+  },
+  {
+    "item": "reserve-a-seat",
+    "programName": "UT San Antonio Global Career Accelerator",
+    "registrationMessage": "Registration is now open.",
+    "phone": "(210) 405-9277",
+    "abbreviation": "UTSA"
+  },
+  {
+    "item": "begin",
+    "credits": "6 UTSA credits",
+    "abbreviation": "UTSA",
+    "phone": "(210) 405-9277"
+  }
+]
